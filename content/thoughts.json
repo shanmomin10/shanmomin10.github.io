@@ -1,4 +1,12 @@
 [
-  {"id":"sample-thought","title":"An idea to revisit","date":"2026-12-06","summary":"A short preview of a thought or observation.","body":"Write your full reflection here. This is sample content, not a statement attributed to the archive owner.","tags":["sample"]},
-  {"id":"sample-note","title":"Notes on a question","date":"2026-12-07","summary":"A question worth exploring later.","body":"Add your questions, observations, and connections here. The archive can grow as your ideas evolve.","tags":["sample"]}
+  {"id":"loneliness",
+  "date":"2026-11-12",
+  "body": "I feel like I've been in a continous cycle of a few lonely weeks followed by a long period of having a good social scene, and I really hope it doesn't repeat. I understand it seems like a stupid thing to complain about, but in the past alot of my friends were new peple in my life so it didn't feel like a punch in the gut when I didn't see them for a while. This years different though because I've grown closer to so many of my friends (even the ones I've had since I was a little kid) and spent so much time with so many people that I don't know if I can bear another period where I go an entire day without speaking to anyone.", 
+   "tags":[]},
+  
+  {"id":"attachment",
+  "date":"2026-12-18",
+  "body": "I have such a hard time letting go of people once I become attached. It's something I've noticed since I was a kid. I've never really made an effort to remedy this feeling, but I think I need to address it because the older I grow and the deeper the connections I build with people, the more disproportionately large the pit in my heart feels when I eventually have to let them go. I need to learn how to cherish the time I've had with someone without constantly wishing I had more of it." 
+  "tags":[]},
+  
 ]

@@ -1,15 +1,22 @@
 [
   {
-    "id": "sample-album",
-    "title": "Example album",
-    "artist": "Example artist",
-    "album": "Example album",
-    "date": "2026-12-03",
-    "favoriteTracks": [
-      "Example track"
-    ],
-    "tags": [
-      "sample"
-    ]
+    "id": "dinner",
+    "title": "Dinner",
+    "artist": "Blood Orange",
+    "album": "Dinner",
+    "date": "2026-10-08",
+    "cover": "assets/albumcovers/dinner.jpg",
+    "favoriteTracks": ["Bad Girls :)"],
+    "tags": []
+  },
+  {
+    "id": "camp",
+    "title": "Camp",
+    "artist": "Childish Gambino",
+    "album": "Camp",
+    "date": "2026-06-20",
+    "cover": "assets/albumcovers/camp.jpg",
+    "favoriteTracks": [],
+    "tags": []
   }
 ]

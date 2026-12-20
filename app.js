@@ -140,7 +140,11 @@ function entry(kind,item) {
     }
   }else{
     const transmission=add(card,"div","thought-transmission");
-    add(transmission,"h3",null,item.title);
+
+    if (item.title) {
+      add(transmission, "h3", null, item.title);
+    }
+    
     if(item.body||item.summary)add(transmission,"p",null,item.body||item.summary);
   }
   // Optional supporting photos for media, quotes or notes.

@@ -1,4 +1,18 @@
 [
-  {"id":"sample-quote","quote":"Your favorite quotation goes here.","author":"Example author","source":"Example source","date":"2026-12-04","tags":["sample"]},
-  {"id":"sample-passage","quote":"A passage you want to remember goes here.","author":"Example author","source":"Example book","date":"2026-12-05","tags":["sample"]}
+  {
+    "id": "srk-baazigar",
+    "quote": "The person who wins after losing is called a gambler.",
+    "author": "Shah Rukh Khan",
+    "source": "Baazigar (1993)",
+    "date": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "love-in-action",
+    "quote": "Love in action is a harsh and dreadful thing compared to love in dreams.",
+    "author": "Fyodor Dostoevsky",
+    "source": "The Brothers Karamazov",
+    "date": "2026-12-15",
+    "tags": []
+  }
 ]
