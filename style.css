@@ -325,3 +325,44 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-top:16px;color:var
   height: auto;
   display: block;
 }
+
+.quote-fragment {
+  background: #242239;
+  border: none;
+  padding: 28px 22px 20px;
+}
+
+.quote-fragment::before {
+  font-family: Georgia, serif;
+  font-size: 64px;
+  color: #aaa5d1;
+  top: 4px;
+  left: 16px;
+}
+
+.entry-quotes .quote-fragment .quote {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-style: italic;
+  line-height: 1.5;
+  color: #e8e4f4;
+  margin: 25px 0 18px;
+}
+
+.quote-attribution {
+  color: #b4accb;
+}
+
+.entry,
+.thought-transmission,
+.music-sleeve {
+  border-bottom: none;
+}
+
+.thought-transmission::before {
+  display: none;
+}
+
+.thought-transmission {
+  padding-left: 18px;
+}
