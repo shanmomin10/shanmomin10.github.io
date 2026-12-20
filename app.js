@@ -133,6 +133,9 @@ function entry(kind,item) {
   else if(kind==="quotes"){
     const fragment=add(card,"div","quote-fragment");
     const quote=add(fragment,"blockquote","quote",item.quote);
+    if (item.translation) {
+      add(fragment, "p", "quote-translation", item.translation);
+}
     if(item.author||item.source){
       const attribution=add(fragment,"div","quote-attribution");
       if(item.author)add(attribution,"span",null,"— "+item.author);

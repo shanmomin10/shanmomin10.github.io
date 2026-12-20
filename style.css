@@ -366,3 +366,54 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-top:16px;color:var
 .thought-transmission {
   padding-left: 18px;
 }
+
+.quote-fragment .quote {
+  white-space: pre-line;
+}
+
+.quote-fragment .quote,
+.quote-translation {
+  white-space: pre-line;
+}
+
+.quote-fragment .quote-translation {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: #aaa5bf;
+  margin-top: 20px;
+}
+
+.entry-quotes .quote-fragment .quote,
+.quote-fragment .quote-translation {
+  white-space: pre-line;
+}
+
+.quote-fragment:has(.quote-translation) {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.quote-fragment:has(.quote-translation)::before {
+  left: 50%;
+  transform: translateX(-50%);
+  top: 6px;
+}
+
+.entry-quotes .quote-fragment:has(.quote-translation) .quote {
+  font-size: clamp(20px, 4vw, 26px);
+  line-height: 1.6;
+  margin: 25px 0;
+}
+
+.quote-fragment .quote-translation {
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 22px 0;
+}
+
+.quote-fragment:has(.quote-translation) .quote-attribution {
+  align-items: center;
+  text-align: center;
+  margin-top: 25px;
+}

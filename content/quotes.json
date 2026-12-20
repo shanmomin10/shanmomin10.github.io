@@ -14,5 +14,15 @@
     "source": "The Brothers Karamazov",
     "date": "2026-12-15",
     "tags": []
-  }
+  },
+  
+  {
+  "id": "kabira",
+  "quote": "Ban liya apna paigambar \n Tar liya tu saat samandar \n Phir bhi sookha mann ke andar \n Kyun reh gaya?  ",
+  "translation": " You tried being your own god \nAnd crossed all seven seas \n But still your heart is dry \n Why is it so? ",
+  "author": "Amitabh Bhattacharya",
+  "source": "Kabira",
+  "date": "2026-12-20",
+  "tags": ["love"]
+}
 ]
