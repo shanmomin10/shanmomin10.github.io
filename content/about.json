@@ -1,0 +1,31 @@
+{
+  "name": "Shan Momin",
+  "intro": "",
+  "description": "",
+  "links": [
+    {
+      "label": "Insta",
+      "url": "https://www.instagram.com/shanmomin10/"
+    },
+    {
+      "label": "Beli",
+      "url": "https://beliapp.co/app/shanmomin10"
+    },
+    {
+      "label": "Goodreads",
+      "url": "https://www.goodreads.com/user/show/207358736?ref_src=ios_share"
+    },
+    {
+      "label": "Letterboxd",
+      "url": "https://boxd.it/m99qT"
+    },
+    {
+      "label": "Spotify",
+      "url": "",
+      "placeholder": true
+    }
+  ],
+  "note": "",
+  "bio": "[short bio goes here]",
+  "avatar": ""
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d1a">
+<meta name="description" content="A personal archive of media, quotes and thoughts.">
+<title>shanmomin10.com</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="boot" class="boot" aria-label="Loading archive" hidden>
+  <div class="boot-inner"><p class="brand">shanmomin10<span>.com</span></p><div id="boot-lines" aria-hidden="true"></div><div class="load-track"><div id="load-bar"></div></div><button id="skip-boot">Skip intro</button></div>
+</div>
+<div class="shell">
+  <header class="topbar">
+    <button id="open-socials" class="yo-trigger" aria-haspopup="dialog" aria-controls="social-panel" aria-expanded="false">yo</button>
+    <a class="brand-link" href="#home" aria-label="Archive home"><span class="brand">shanmomin10<span>.com</span></span></a>
+    <button class="crest-tab" id="open-index" aria-label="Open archive navigation" title="Open archive navigation" aria-haspopup="dialog" aria-controls="archive-index" aria-expanded="false"><img class="crest" src="assets/barca-crest.png" width="52" height="52" alt=""></button>
+  </header>
+  <main id="main">
+    <section id="page" aria-live="polite"></section>
+  </main>
+  <footer><span>© shanmomin10.com</span></footer>
+</div>
+
+<!-- Quick links, kept separate from navigation and the feed. -->
+<dialog id="social-panel" class="social-panel" aria-labelledby="social-heading">
+  <div class="social-inner">
+    <div class="social-heading"><h2 id="social-heading">yo</h2><button id="close-socials" class="close-index" aria-label="Close social links" autofocus>×</button></div>
+    <div id="social-links" class="social-links"></div>
+  </div>
+</dialog>
+
+<!-- Navigation is deliberately hidden until requested. -->
+<dialog id="archive-index" class="index-drawer" aria-labelledby="index-heading">
+  <div class="drawer-inner">
+    <div class="drawer-heading">
+      <h2 id="index-heading">~/</h2>
+      <button id="close-index" class="close-index" aria-label="Close index" autofocus>×</button>
+    </div>
+    <nav class="index-nav" aria-label="Archive sections">
+      <a href="#home" data-page="home"><span class="nav-icon">~</span> everything</a>
+      <details class="media-nav" id="media-nav">
+        <summary><span class="nav-icon">▤</span> media</summary>
+        <div class="media-subnav">
+          <a href="#media" data-page="media">all media</a>
+          <a href="#books" data-page="books">books</a>
+          <a href="#films" data-page="films">films</a>
+          <a href="#shows" data-page="shows">shows</a>
+          <a href="#music" data-page="music">music</a>
+        </div>
+      </details>
+      <a href="#quotes" data-page="quotes"><span class="nav-icon">“</span> quotes</a>
+      <a href="#thoughts" data-page="thoughts"><span class="nav-icon">≡</span> thoughts</a>
+      <a href="#memories" data-page="memories"><span class="nav-icon">▧</span> memories</a>
+      <a href="#about" data-page="about"><span class="nav-icon">?</span> about</a>
+    </nav>
+    <form class="archive-search" id="archive-search">
+      <label for="archive-query">Search archive</label>
+      <div class="search-row"><input id="archive-query" type="search" placeholder="Find anything..." autocomplete="off"><button type="submit" aria-label="Search">⌕</button></div>
+    </form>
+    <button class="surprise" id="surprise"><span aria-hidden="true">⟳</span> random entry</button>
+    <details class="console-disclosure">
+      <summary>›_ terminal</summary>
+      <section class="terminal" aria-label="Interactive terminal">
+        <div class="terminal-head"><span>CONSOLE</span><button id="clear" class="text-button">clear</button></div>
+        <div id="output" role="log" aria-live="polite"><p><span class="accent">[ready]</span> Type <button class="inline-command" data-command="help">help</button> for available commands.</p></div>
+        <form id="command-form"><label for="command"><span class="prompt">~$</span></label><input id="command" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="enter command..." aria-label="Terminal command"><button type="submit" class="enter">enter</button></form>
+      </section>
+      <button class="text-button reboot" id="reboot">↻ reboot</button>
+    </details>
+  </div>
+</dialog>
+<template id="home-template">
+  <section class="profile" id="profile" aria-label="Profile"></section>
+  <div id="feed" class="archive-feed"></div>
+</template>
+</body></html>

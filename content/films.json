@@ -1,0 +1,11 @@
+[
+  {
+    "id": "sample-film",
+    "title": "Example film",
+    "date": "2026-12-02",
+    "tags": [
+      "sample"
+    ],
+    "thoughts": "Add a short review or an interesting moment."
+  }
+]

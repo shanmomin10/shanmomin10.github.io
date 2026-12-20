@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sample-album",
+    "title": "Example album",
+    "artist": "Example artist",
+    "album": "Example album",
+    "date": "2026-12-03",
+    "favoriteTracks": [
+      "Example track"
+    ],
+    "tags": [
+      "sample"
+    ]
+  }
+]

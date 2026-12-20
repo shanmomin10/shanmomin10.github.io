@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-book",
+    "title": "Example book",
+    "date": "2026-12-01",
+    "tags": [
+      "sample"
+    ],
+    "status": "Reading",
+    "rating": null
+  }
+]

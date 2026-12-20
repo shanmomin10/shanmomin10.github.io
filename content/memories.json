@@ -1,0 +1,11 @@
+[
+  {
+    "id": "sample-memory",
+    "title": "Example memory",
+    "date": "2026-12-08",
+    "location": "",
+    "note": "A photo and a few words to remember the day.",
+    "photos": [],
+    "tags": ["sample"]
+  }
+]

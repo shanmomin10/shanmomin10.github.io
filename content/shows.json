@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-show",
+    "title": "Example series",
+    "date": "2026-12-03",
+    "tags": [
+      "sample"
+    ],
+    "status": "Watching",
+    "thoughts": "Keep track of where you are in a series."
+  }
+]

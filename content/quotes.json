@@ -1,0 +1,4 @@
+[
+  {"id":"sample-quote","quote":"Your favorite quotation goes here.","author":"Example author","source":"Example source","date":"2026-12-04","tags":["sample"]},
+  {"id":"sample-passage","quote":"A passage you want to remember goes here.","author":"Example author","source":"Example book","date":"2026-12-05","tags":["sample"]}
+]
