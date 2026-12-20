@@ -1,11 +1,20 @@
 [
   {
-    "id": "sample-memory",
-    "title": "Example memory",
-    "date": "2026-12-08",
-    "location": "",
-    "note": "A photo and a few words to remember the day.",
-    "photos": [],
-    "tags": ["sample"]
+    "id": "adam-birthday",
+    "title": "kirkday",
+    "date": "2026-09-10",
+    "location": "Yunis' place",
+    "note": "In honor of Kirk (and Adame)",
+    "photos": [
+      {
+        "src": "assets/memories/adambday/adambday1.jpg",
+        "alt": "Birthday celebration"
+      },
+      {
+        "src": "assets/memories/adambday/adambday2.jpg",
+        "alt": "Friends"
+      }
+    ],
+    "tags": ["friends"]
   }
 ]

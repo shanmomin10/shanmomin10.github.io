@@ -1,11 +1,18 @@
 [
   {
-    "id": "sample-film",
-    "title": "Example film",
-    "date": "2026-12-02",
-    "tags": [
-      "sample"
-    ],
-    "thoughts": "Add a short review or an interesting moment."
+    "id": "zindagi-na-milegi-dobara",
+    "title": "Zindagi Na Milegi Dobara (2011)",
+    "date": "2026-06-22",
+    "cover": "assets/films/zindagi-na-milegi-dobara.jpg",
+    "url": "",
+    "tags": ["friendship", "purpose", "freedom", "self-discovery"]
+  },
+  {
+    "id": "swades",
+    "title": "Swades (2004)",
+    "date": "2026-08-16",
+    "cover": "assets/films/swades.jpg",
+    "url": "",
+    "tags": ["belonging", "purpose", "home", "identity", "community"]
   }
 ]

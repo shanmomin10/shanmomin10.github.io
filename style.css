@@ -310,3 +310,18 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-top:16px;color:var
   .brand{font-size:clamp(16px,5.15vw,22px);letter-spacing:-.045em}
   .entry p,.thought-transmission p,.film-copy .film-review,.show-copy .show-thoughts,.memory-caption p,.music-copy .music-note{font-size:16px;line-height:1.65}
 }
+
+.profile-picture {
+  width: 145px;
+  height: auto;
+  aspect-ratio: auto;
+  border-radius: 5px;
+  border: none;
+}
+
+.profile-photo {
+  position: static;
+  width: 100%;
+  height: auto;
+  display: block;
+}

@@ -1,12 +1,32 @@
 [
   {
-    "id": "sample-book",
-    "title": "Example book",
-    "date": "2026-12-01",
-    "tags": [
-      "sample"
-    ],
+    "id": "white-nights",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "date": "2026-12-07",
+    "cover": "assets/bookcovers/whitenights.jpg",
+    "tags": ["loneliness", "romanticism"],
     "status": "Reading",
     "rating": null
+  },
+  {
+    "id": "medium-raw",
+    "title": "Medium Raw",
+    "author": "Anthony Bourdain",
+    "date": "2026-07-20",
+    "cover": "assets/bookcovers/mediumraw.jpg",
+    "tags": ["food"],
+    "status": "Finished",
+    "rating": 7.5
+  },
+  {
+    "id": "kitchen-confidential",
+    "title": "Kitchen Confidential",
+    "author": "Anthony Bourdain",
+    "date": "2026-07-05",
+    "cover": "assets/bookcovers/kitchenconfidential.jpg",
+    "tags": ["food"],
+    "status": "Finished",
+    "rating": 8.5
   }
 ]

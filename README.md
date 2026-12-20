@@ -1,6 +1,6 @@
 # shanmomin10.com
 
-This is the standalone export of your personal archive, including the current mobile layout, typefaces, five social menu items, and editable sample content. It needs no build process, framework, backend or paid hosting. The site loads plain JSON content in the browser. Your edits in this independent copy do not automatically change the original ChatGPT-hosted preview.
+This is the standalone export of my personal archive, including the current mobile layout, typefaces, five social menu items, and editable sample content. It needs no build process, framework, backend or paid hosting. The site loads plain JSON content in the browser. Your edits in this independent copy do not automatically change the original ChatGPT-hosted preview.
 
 ## Start here
 
