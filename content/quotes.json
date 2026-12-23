@@ -24,5 +24,18 @@
   "source": "Kabira",
   "date": "2026-12-20",
   "tags": ["love"]
-}
+},
+
+ {
+    "id": "jurassic-world",
+    "quote": "The key to a happy life is to accept you are never actually in control.",
+    "author": "Kumar, CEO",
+    "source": "Jurassic World (2015)",
+    "date": "2026-12-23",
+    "tags": []
+  }
+
+
+
+
 ]
